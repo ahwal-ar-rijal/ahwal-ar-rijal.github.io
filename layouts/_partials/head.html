@@ -1,6 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<link rel="preload" href="/fonts/noto-serif.woff2" as="font" type="font/woff2" crossorigin>
 {{- $titolo := cond .IsHome site.Title (printf "%s · %s" .Title site.Params.breve) }}
 {{- $desc := site.Params.description }}
 {{- with .Params.ruolo }}{{ $desc = printf "%s — %s" $.Title . }}{{ end }}

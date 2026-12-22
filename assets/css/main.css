@@ -1,5 +1,30 @@
 /* Aḥwāl ar-riǧāl — unico foglio di stile, inserito inline (≤ 10 KB minificato). */
 
+/* Font propri: Noto Serif (latino esteso con i segni DIN 31635) e Amiri (arabo).
+   «Noto Serif ripiego» è Georgia con le metriche di Noto Serif, per evitare salti
+   durante lo scambio (valori da scripts/sottoinsiemi.py). */
+@font-face {
+  font-family: "Noto Serif";
+  src: url(/fonts/noto-serif.woff2) format("woff2");
+  font-weight: 400 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif";
+  src: url(/fonts/noto-serif-italic.woff2) format("woff2");
+  font-weight: 400 700; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif ripiego";
+  src: local("Georgia");
+  size-adjust: 107.5%; ascent-override: 99.4%; descent-override: 27.2%; line-gap-override: 0%;
+}
+@font-face {
+  font-family: Amiri;
+  src: url(/fonts/amiri.woff2) format("woff2");
+  font-weight: 400; font-display: swap;
+  unicode-range: U+0600-06FF, U+200C-200F;
+}
+
 :root {
   --bg: #f7f6f1;
   --ink: #1c1f1b;
@@ -10,8 +35,8 @@
   --dt: #14614a; --db: #e6f2ea; --dl: #9cc8ad;
   --at: #1f4e79; --ab: #e6eef7; --al: #a9c3df;
   --pt: #7a4f0f; --pb: #fbf0d9; --pl: #dcc189;
-  --serif: Georgia, "Times New Roman", serif;
-  --arab: "Geeza Pro", "Traditional Arabic", "Noto Naskh Arabic", serif;
+  --serif: "Noto Serif", "Noto Serif ripiego", Georgia, "Times New Roman", serif;
+  --arab: Amiri, "Geeza Pro", "Traditional Arabic", "Noto Naskh Arabic", serif;
   --mono: ui-monospace, Consolas, "Liberation Mono", monospace;
   color-scheme: light dark;
 }
