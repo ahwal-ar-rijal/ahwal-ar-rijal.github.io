@@ -1,7 +1,7 @@
 {{- $g := .Get 0 -}}
 {{- $nomi := dict "D" "documentato" "A" "attribuito" "P" "di parte" -}}
 {{- with index $nomi $g -}}
-<span class="g g{{ $g }}">{{ $g }}{{ if ne ($.Get 1) "legenda" }}<span class="vh"> ({{ . }})</span>{{ end }}</span>
+<span class="g g{{ $g }}" title="{{ . }}">{{ $g }}{{ if ne ($.Get 1) "legenda" }}<span class="vh"> ({{ . }})</span>{{ end }}</span>
 {{- else -}}
 {{- errorf "grado sconosciuto %q in %s: usare D, A o P" $g $.Page.File.Path -}}
 {{- end -}}

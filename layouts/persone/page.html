@@ -1,6 +1,6 @@
 {{ define "main" }}
 <article data-pagefind-body>
-<header>
+<header class="fronte">
 <h1>{{ .Title }}{{ with .Params.title_ar }}<span class="h1ar" lang="ar" dir="rtl">{{ . }}</span>{{ end }}</h1>
 {{- with .Params.ruolo }}
 <p class="ruolo">{{ . }}</p>
@@ -11,11 +11,10 @@
 {{- end }}
 </header>
 {{- $toc := .TableOfContents | replaceRE `</?nav[^>]*>` "" }}
-{{- if or $toc .Params.fonti }}
 <nav class="indice" aria-label="Indice della scheda">
 {{- if $toc }}{{ replace $toc "</ul>" `<li><a href="#fonti">Fonti</a></li></ul>` | safeHTML }}{{ else }}<ul><li><a href="#fonti">Fonti</a></li></ul>{{ end -}}
 </nav>
-{{- end }}
+<div class="prosa">
 {{ .Content }}
 {{- with .Params.fonti }}
 <h2 id="fonti">Fonti</h2>
@@ -30,5 +29,6 @@
 {{- with .Params.chiusa }}
 <p class="chiusa">{{ . }}</p>
 {{- end }}
+</div>
 </article>
 {{ end }}

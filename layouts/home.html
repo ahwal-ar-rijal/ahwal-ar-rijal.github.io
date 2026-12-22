@@ -1,6 +1,9 @@
 {{ define "main" }}
-<h1>{{ site.Title }}</h1>
+<header class="fronte">
+<h1>{{ partial "nome-alterno.html" . }}<span class="sott">{{ site.Params.sottotitolo }}</span></h1>
+<span class="orn"></span>
 {{ .Content }}
+</header>
 {{- $p := sort (where site.RegularPages "Section" "persone") "Params.ricerca" }}
 {{- $ini := slice }}
 {{- range $p }}{{ $ini = $ini | append (upper (substr .Params.ricerca 0 1)) }}{{ end }}
@@ -17,7 +20,7 @@
 <h2>{{ $l }}</h2>
 <ul class="schede">
 {{- range $p }}{{ if eq (upper (substr .Params.ricerca 0 1)) $l }}
-<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.title_ar }} <span lang="ar" dir="rtl">{{ . }}</span>{{ end }}{{ with .Params.ruolo }}<br><span class="mut">{{ . }}</span>{{ end }}</li>
+<li><a class="voce" href="{{ .RelPermalink }}"><span class="nome">{{ .Title }}</span>{{ with .Params.title_ar }}<span lang="ar" dir="rtl">{{ . }}</span>{{ end }}{{ with .Params.ruolo }}<span class="mut">{{ . }}</span>{{ end }}</a></li>
 {{- end }}{{ end }}
 </ul>
 </section>

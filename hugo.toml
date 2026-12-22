@@ -8,6 +8,8 @@ disableKinds = ["taxonomy", "term", "rss"]
 
 [params]
   breve = "Aḥwāl ar-riǧāl"
+  breve_ar = "أحوال الرجال"
+  sottotitolo = "Le condizioni degli uomini"
   description = "Schede su persone di scienza: ciò che risulta dalle fonti, con grado di attendibilità."
 
 [markup.goldmark.renderer]
