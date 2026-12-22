@@ -1,5 +1,5 @@
 {{ define "main" }}
-<article data-pagefind-body>
+<article{{ if ne .Params.cerca false }} data-pagefind-body{{ end }}>
 <header class="fronte"><h1>{{ .Title }}</h1></header>
 {{- if .Params.indice }}
 {{- with .TableOfContents | replaceRE `</?nav[^>]*>` "" }}
