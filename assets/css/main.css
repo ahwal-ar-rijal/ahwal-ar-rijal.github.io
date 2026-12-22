@@ -150,3 +150,14 @@ footer.sito { margin-top: 4rem; padding-top: 1rem; padding-bottom: 2rem; border-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Pagina Cerca: colori dell'interfaccia Pagefind allineati al sito */
+.ricerca {
+  --pagefind-ui-scale: .9;
+  --pagefind-ui-primary: var(--ac);
+  --pagefind-ui-text: var(--ink);
+  --pagefind-ui-background: var(--bg);
+  --pagefind-ui-border: var(--ln);
+  --pagefind-ui-tag: var(--qb);
+  --pagefind-ui-font: var(--serif);
+}

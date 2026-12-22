@@ -1,0 +1,11 @@
+{{ define "head" }}
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+{{- end }}
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p>Si può cercare anche senza diacritici: per esempio <em>idrisi</em> trova al-Idrīsī.</p>
+<div id="ricerca" class="ricerca"></div>
+<noscript><p>La ricerca richiede JavaScript. L'<a href="/">elenco delle schede</a> funziona anche senza.</p></noscript>
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>new PagefindUI({element: "#ricerca", showImages: false, showSubResults: true, resetStyles: false});</script>
+{{ end }}
