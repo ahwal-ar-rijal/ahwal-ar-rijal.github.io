@@ -6,7 +6,7 @@ alias:
   - "Abū Yaḥyā al-Idrīsī al-Fāsī"
   - "Abū Yaḥyā ʿAbd Allāh al-Idrīsī"
   - "al-Idrīsī"
-ruolo: "Supervisore delle Dūr al-Ḥadīṯ di Fès."
+ruolo: "Supervisore della Dār al-Ḥadīṯ di Fès."
 aggiornata: 2026-12-21
 chiusa: "Allāh ne sa di più."
 fonti:
@@ -36,7 +36,7 @@ Qui è riportato ciò che è stato trovato: giudizi, contestazioni, cronologia. 
 
 ### Ṣalāḥ Kantūš, Yaḥyā an-Nahārī, Rāʾid al-Mahdāwī {{< grado "A" >}}
 
-Tre risposte alla stessa domanda, posta da un fratello marocchino e raccolta in un post di un canale di Tamāra intitolato «{{< ar >}}تحذير أولي العرفان من مجالسة أبي يحيى الصعفوق الفتان عبدالله الإدريسي الفاسي{{< /ar >}}» (titolo del redattore del canale). L'interrogante lo descrive così: insegna nelle Dūr al-Ḥadīṯ, non siede presso gli studiosi e non viaggia per il sapere, è sostenitore assoluto di Ibn Hādī e diffonde le sue parole contro ʿArafāt, aẓ-Ẓafīrī, Nizār, ar-Rifāʿī e Bandar. I responsi valgono per questa descrizione.
+Tre risposte alla stessa domanda, posta da un fratello marocchino e raccolta in un post di un canale di Tamāra intitolato «{{< ar >}}تحذير أولي العرفان من مجالسة أبي يحيى الصعفوق الفتان عبدالله الإدريسي الفاسي{{< /ar >}}» (titolo del redattore del canale). L'interrogante lo descrive così: insegna nella Dār al-Ḥadīṯ, non siede presso gli studiosi e non viaggia per il sapere, è sostenitore assoluto di Ibn Hādī e diffonde le sue parole contro ʿArafāt, aẓ-Ẓafīrī, Nizār, ar-Rifāʿī e Bandar. I responsi valgono per questa descrizione.
 
 > **Ṣalāḥ Kantūš** (consenso a pubblicare: «{{< ar >}}لا بأس{{< /ar >}}»): {{< ar >}}قل له سيحرق ابن هادي إن بقيت معه كما احترق أتباع المخالفين للسنة من قبل ومن بعد{{< /ar >}}
 >
@@ -71,7 +71,7 @@ In uno Short ringrazia Ibn Hādī per l'accoglienza dei «figli marocchini» e i
 
 #### La sua versione {{< grado "D" >}}
 
-Conferenza *Rafʿ al-īhām*, parte 2. Il coordinamento delle Dūr al-Ḥadīṯ ha condizioni concordate, tra cui la consultazione sulle grandi attività di daʿwa e sui contatti esterni (*šarṭ at-tašāwur*). I fratelli di Ṣafrū dissero di non conoscerle; la questione fu posta a Ibn Hādī, che avrebbe detto {{< ar >}}ستة مصابيح خير من مصباح واحد{{< /ar >}} e indicato di consigliarli e, in caso di rifiuto, di separarli dal gruppo. Aggiunge: {{< ar >}}والله ما ندعي العصمة{{< /ar >}}. {{< fonte url="https://www.youtube.com/watch?v=s23tE73G7JM" />}}
+Conferenza *Rafʿ al-īhām*, parte 2. Il coordinamento della Dār al-Ḥadīṯ ha condizioni concordate, tra cui la consultazione sulle grandi attività di daʿwa e sui contatti esterni (*šarṭ at-tašāwur*). I fratelli di Ṣafrū dissero di non conoscerle; la questione fu posta a Ibn Hādī, che avrebbe detto {{< ar >}}ستة مصابيح خير من مصباح واحد{{< /ar >}} e indicato di consigliarli e, in caso di rifiuto, di separarli dal gruppo. Aggiunge: {{< ar >}}والله ما ندعي العصمة{{< /ar >}}. {{< fonte url="https://www.youtube.com/watch?v=s23tE73G7JM" />}}
 
 </div>
 <div>
@@ -87,7 +87,7 @@ La Dār al-Ḥadīṯ di Ṣafrū respinge l'accusa di rifiutare la cooperazione
 
 - **Testo «da Midelt»** (anonimo): conferenza su Abū Bakr, poi incontro in casa di un capo dei «Mufarriqa» con ġība di al-Buḫārī; nessuna condanna degli attacchi di Ḫālid al-Miṣrī, al-ʿUtaybī, Sunayqra.
 - **Domanda n. 7**: uno shaykh non identificato risponde «{{< ar >}}لا أنصح به{{< /ar >}}».
-- **Post «Tagayyur taktīkī»**: lo colloca nella prima «legione» sotto Abū Usāma al-Kūrī, con as-Salāwī at-Tanġīrī, al-Maʿāšī, Lasbāṭī e al-Ḫanbūbī.
+- **Post «Taġayyur taktīkī»**: lo colloca nella prima «legione» sotto Abū Usāma al-Kūrī, con as-Salāwī at-Tanġīrī, al-Maʿāšī, Lasbāṭī e al-Ḫanbūbī.
 - **Replica di Būdarbāla a Salāmī**: sostiene che Salāmī avesse descritto al-Idrīsī come portatore di notizie al gruppo di al-Kūrī.
 - **Nota vocale di Salāmī**: nel senso, «il nostro fratello Abū Yaḥyā ʿAbd Allāh al-Idrīsī è con loro», e il bene del suo pentimento sarebbe lasciare quella frequentazione.
 

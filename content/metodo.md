@@ -34,7 +34,7 @@ I nomi e i termini arabi sono trascritti secondo la norma DIN 31635, in modo uni
 
 ## ʿIlm ar-riǧāl secondo il manhaǧ salafita {#ilm-ar-rijal}
 
-Ogni punto è attribuito a chi lo dice; i riferimenti rimandano alle pagine di Shāmila.
+Ogni punto è attribuito a chi lo dice; i riferimenti rimandano alle pagine di Šāmila.
 
 ### 1. Il principio: ǧarḥ e taʿdīl sono naṣīḥa, non ġība
 
@@ -42,7 +42,7 @@ Ogni punto è attribuito a chi lo dice; i riferimenti rimandano alle pagine di S
 
 **Ibn Sīrīn**, riportato da Muslim: «{{< ar >}}إِنَّ هَذَا الْعِلْمَ دِينٌ. فَانْظُرُوا عَمَّنْ تَأْخُذُونَ دِينَكُمْ{{< /ar >}}»; e: «{{< ar >}}لَمْ يَكُونُوا يَسْأَلُونَ عَنِ الإِسْنَادِ. فَلَمَّا وَقَعَتِ الْفِتْنَةُ، قَالُوا: سَمُّوا لَنَا رِجَالَكُمْ. فَيُنْظَرُ إِلَى أَهْلِ السُّنَّةِ فَيُؤْخَذُ حَدِيثُهُمْ وَيُنْظَرُ إِلَى أَهْلِ الْبِدَعِ فَلَا يُؤْخَذُ حَدِيثُهُمْ{{< /ar >}}» — [ibid.](https://shamela.ws/book/1727/26).
 
-**Aḥmad b. Ḥanbal**, a Abū Turāb an-Naḫšabī che lo rimproverava («lā tagtabi l-ʿulamāʾ»): «{{< ar >}}وَيْحَكَ! هَذَا نَصِيحَةٌ، لَيْسَ هَذَا غِيبَةً{{< /ar >}}» — in [Ibn Raǧab, Šarḥ ʿilal at-Tirmiḏī, 1/349](https://shamela.ws/book/9552/296); [Ibn Kaṯīr, al-Bāʿiṯ al-ḥaṯīṯ, p. 243](https://shamela.ws/book/21571/192); [Ibn al-Ǧawzī, Talbīs Iblīs, p. 775](https://shamela.ws/book/11302/768).
+**Aḥmad b. Ḥanbal**, a Abū Turāb an-Naḫšabī che lo rimproverava («lā taġtabi l-ʿulamāʾ»): «{{< ar >}}وَيْحَكَ! هَذَا نَصِيحَةٌ، لَيْسَ هَذَا غِيبَةً{{< /ar >}}» — in [Ibn Raǧab, Šarḥ ʿilal at-Tirmiḏī, 1/349](https://shamela.ws/book/9552/296); [Ibn Kaṯīr, al-Bāʿiṯ al-ḥaṯīṯ, p. 243](https://shamela.ws/book/21571/192); [Ibn al-Ǧawzī, Talbīs Iblīs, p. 775](https://shamela.ws/book/11302/768).
 
 **Šuʿba**: «{{< ar >}}تَعَالَوْا حَتَّى نَغْتَابَ فِي اللهِ سَاعَةً{{< /ar >}}» (cioè: il ǧarḥ wa-t-taʿdīl); **Ibn al-Mubārak**: «{{< ar >}}اسْكُتْ، إِذَا لَمْ نُبَيِّنْ كَيْفَ يُعْرَفُ الْحَقُّ مِنَ الْبَاطِلِ؟{{< /ar >}}» — [Ibn Raǧab, Šarḥ ʿilal at-Tirmiḏī, 1/349](https://shamela.ws/book/9552/296).
 
@@ -82,18 +82,17 @@ Ogni punto è attribuito a chi lo dice; i riferimenti rimandano alle pagine di S
 ### 4. Il kalām al-aqrān
 
 - **Ibn ʿAbbās** (attribuito): «{{< ar >}}اسْتَمِعُوا عِلْمَ الْعُلَمَاءِ وَلَا تُصَدِّقُوا بَعْضَهُمْ عَلَى بَعْضٍ…{{< /ar >}}» — [Ibn ʿAbd al-Barr, Ǧāmiʿ bayān al-ʿilm, 2/1090](https://shamela.ws/book/22367/1421).
-- **Ibn ʿAbd al-Barr**: chi ha ʿadāla sicura e imāma nota non si ascolta a suo carico senza prova (burhān) valida — in [as-Sakhāwī, Fatḥ al-muġīṯ, 2/32](https://shamela.ws/book/5963/367).
-- **Ibn aṣ-Ṣalāḥ / as-Sakhāwī** riportano la restrizione: il ǧarḥ spiegato non vale contro un ʿadl se vi è un indizio di taʿaṣṣub maḏhabī o di rivalità mondana — [Fatḥ al-muġīṯ, 2/33](https://shamela.ws/book/5963/368).
-- **adh-Ḏahabī** (Siyar): «kalām al-aqrān baʿḍihim fī baʿḍ muhdar lā ʿibra bihi», specie se un gruppo equo ha lodato la persona — [Siyar aʿlām an-nubalāʾ, 7/40](https://shamela.ws/book/10906/4704).
+- **Ibn ʿAbd al-Barr**: chi ha ʿadāla sicura e imāma nota non si ascolta a suo carico senza prova (burhān) valida — in [as-Saḫāwī, Fatḥ al-muġīṯ, 2/32](https://shamela.ws/book/5963/367).
+- **Ibn aṣ-Ṣalāḥ / as-Saḫāwī** riportano la restrizione: il ǧarḥ spiegato non vale contro un ʿadl se vi è un indizio di taʿaṣṣub maḏhabī o di rivalità mondana — [Fatḥ al-muġīṯ, 2/33](https://shamela.ws/book/5963/368).
+- **aḏ-Ḏahabī** (Siyar): «kalām al-aqrān baʿḍihim fī baʿḍ muhdar lā ʿibra bihi», specie se un gruppo equo ha lodato la persona — [Siyar aʿlām an-nubalāʾ, 7/40](https://shamela.ws/book/10906/4704).
 - **as-Subkī**: affina la regola; il kalām di un pari contro un pari va verificato con grande cautela finché non emerga chiaramente — [al-Ašbāh wa-n-naẓāʾir, 1/447–448](https://shamela.ws/book/8634/468); [Qāʿida fī l-ǧarḥ wa-t-taʿdīl](https://shamela.ws/book/26113/12).
-- **al-Ḏahabī** (citato da as-Suyūṭī, Tadrīb ar-rāwī): nessuna coppia di critici ha mai concordato nel dichiarare affidabile un debole o debole un affidabile — [as-Suyūṭī, Tadrīb ar-rāwī, 1/363–364](https://shamela.ws/book/9329/341).
+- **aḏ-Ḏahabī** (citato da as-Suyūṭī, Tadrīb ar-rāwī): nessuna coppia di critici ha mai concordato nel dichiarare affidabile un debole o debole un affidabile — [as-Suyūṭī, Tadrīb ar-rāwī, 1/363–364](https://shamela.ws/book/9329/341).
 - al-ʿIrāqī riporta l'esempio di an-Nasāʾī contro Aḥmad b. Ṣāliḥ al-Miṣrī: giudizio respinto dagli ḥuffāẓ come taḥāmul — [Šarḥ at-Tabṣira, 2/326](https://shamela.ws/book/1779/806).
-- **al-Albānī**: respinge l'obiezione «il critico non ha visto l'imām», chiedendo se i critici l'avrebbero accolta se lo avessero visto — [Irwāʾ al-ġalīl, 2/279](https://shamela.ws/book/22592/601).
 
 ### 5. Il biasimo non deve diventare ṭaʿn né iṭlāq
 
 - **al-Albānī**: il ǧarḥ degli imām della critica non è ṭaʿn illecito, ma i salafiyyīn non attaccano gli imām dei Musulmani — [Ǧāmiʿ turāṯ, 2/337](https://shamela.ws/book/145205/840) *(vedi §1)*.
 - **Ibn ʿUṯaymīn**: non nominare la persona quando basta descrivere la qualità; chi diffonde fitna e difetti va avvertito in generale — [Liqāʾ, 98/21](https://shamela.ws/book/7687/2852).
 - **Ibn ʿUṯaymīn** sul procedere verso un ʿālim di cui si è sentito un parere: contattarlo prima per verificare la notizia, perché le attribuzioni sbagliate nascono da malizia, da cattiva formulazione della domanda o da fraintendimento della risposta — [Liqāʾ, 120/9](https://shamela.ws/book/7687/3418).
-- **as-Sakhāwī**: il ǧarḥ senza taṯabbut danneggia; un moderno che calunniò i dotti fu allontanato dalla città — [Fatḥ al-muġīṯ, 4/351](https://shamela.ws/book/5963/1364).
+- **as-Saḫāwī**: il ǧarḥ senza taṯabbut danneggia; un moderno che calunniò i dotti fu allontanato dalla città — [Fatḥ al-muġīṯ, 4/351](https://shamela.ws/book/5963/1364).
 - **Ibn Taymiyya**: il rispetto delle persone e il rifiuto del loro errore vanno distinti; chi manifesta bidʿa va trattato con taʾlīf o hiǧr secondo la maṣlaḥa — [Minhāǧ as-sunna, 1/65](https://shamela.ws/book/927/63).

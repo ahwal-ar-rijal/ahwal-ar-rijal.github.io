@@ -79,7 +79,7 @@ def verifica(path, testo):
 
 def ripiego(noto_src, georgia_src):
     """Valori per @font-face di ripiego su Georgia con le metriche di Noto Serif."""
-    campione = "Abū Yaḥyā ʿAbd Allāh al-Idrīsī supervisore delle Dūr al-Ḥadīṯ di Fès"
+    campione = "Abū Yaḥyā ʿAbd Allāh al-Idrīsī supervisore della Dār al-Ḥadīṯ di Fès"
     def larghezza(f):
         cmap, hmtx = f.getBestCmap(), f["hmtx"]
         return sum(hmtx[cmap[ord(c)]][0] for c in comuni) / f["head"].unitsPerEm
