@@ -34,7 +34,7 @@ LATINO = (
 DIN = "āīūĀĪŪḥṣḍṭẓġḫšṯḏǧḤṢḌṬẒĠḪŠṮḎǦʿʾ"
 
 ARABO = (
-    [0x20, 0xA0] + list(range(0x600, 0x700))
+    [0x20, 0xA0, 0xFDFA] + list(range(0x600, 0x700))  # ﷺ incluso
     + list(range(0x200C, 0x2010)) + [0x2018, 0x2019, 0x201C, 0x201D, 0x2026, 0x25CC]
 )
 
@@ -97,7 +97,7 @@ def main():
     ok = verifica(noto(src / "NotoSerif.ttf", "noto-serif.woff2"), DIN)
     ok &= verifica(noto(src / "NotoSerif-Italic.ttf", "noto-serif-italic.woff2"), DIN)
     a = sottoinsieme(TTFont(src / "Amiri-Regular.ttf"), ARABO, "amiri.woff2", FEATURE_ARABE)
-    ok &= verifica(a, "أبو يحيى عبد الله الإدريسي الفاسي يُجلَس")
+    ok &= verifica(a, "أبو يحيى عبد الله الإدريسي الفاسي يُجلَس ﷺ")
     if len(sys.argv) > 2:
         ripiego(src / "NotoSerif.ttf", sys.argv[2])
     sys.exit(0 if ok else 1)

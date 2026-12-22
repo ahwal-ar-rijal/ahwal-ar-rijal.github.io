@@ -24,7 +24,10 @@ fonti:
     url: "https://www.youtube.com/watch?v=gpmSGA8JCu0"
   - testo: "Šākir Abū al-Faraǧ"
     url: "https://www.youtube.com/watch?v=HRbxgk1I57I"
-  - testo: "Materiali del progetto: post di Tamāra e screenshot di Kantūš, an-Nahārī, al-Mahdāwī; audio del bayān; nota vocale di Salāmī; testo di Būdarbāla; testo «da Midelt»; domanda n. 7; post «Tagayyur taktīkī»."
+  - testo: "**Daʿwah di Tamāra**: [canale t.me/temara_da3wa](https://t.me/temara_da3wa) (post «Taḥḏīr ulī l-ʿirfān…» e «Bayān ǧahl al-mutaʿālim»; audio del bayān di az-Zintānī). Immagini dei giudizi di Kantūš, an-Nahārī, al-Mahdāwī e al-ʿAdanī: [1](http://www7.0zz0.com/2018/06/20/18/798394274.jpg) · [2](http://www10.0zz0.com/2018/06/14/20/333047450.png) · [3](http://www10.0zz0.com/2018/06/14/20/715083425.png) · [4](http://www10.0zz0.com/2018/06/14/20/144965618.png) (host non raggiungibile; trascrizioni da screenshot in nostro possesso, l'immagine 4 non letta). Audio di az-Zintānī su Zippyshare: link chiuso."
+  - testo: "**Altri canali**: [post n. 4693, *aljjarhwata3dil*](https://t.me/aljjarhwata3dil/4693) (non letto) · [«Chi sono i Ṣaʿāfiqa?»](https://t.me/sa3afi9a) (post «Taġayyur taktīkī») · [pagina Facebook a lui riferita](https://www.facebook.com/p/%D8%A7%D9%84%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A3%D8%A8%D9%88-%D9%8A%D8%AD%D9%8A%D9%89-%D8%A7%D9%84%D8%A7%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A-%D9%88%D9%81%D9%82%D9%87-%D8%A7%D9%84%D9%84%D9%87-100089583657191/)."
+  - testo: "**Contesto sui sapienti**: [Rabīʿ al-Madḫalī sulla fitnah dei Ṣaʿāfiqa](https://abukhadeejah.com/decisive-words-from-the-allamah-shaykh-rabee-al-madkhali-the-fitnah-of-the-saafiqah/) · [Muḥammad Hādī: accuse e risposta dei kibār](https://abukhadeejah.com/muhammad-hadi-allegations-and-response-of-the-major-scholars/)."
+  - testo: "Materiali senza link pubblico: audio del bayān; nota vocale di Salāmī; testo di Būdarbāla; testo «da Midelt»; domanda n. 7; scritto di al-Muḥammadī (6 Raǧab 1439)."
 ---
 
 Qui è riportato ciò che è stato trovato: giudizi, contestazioni, cronologia. Gradi: {{< grado "D" "legenda" >}} documentato · {{< grado "A" "legenda" >}} attribuito (da didascalia, titolo o screenshot) · {{< grado "P" "legenda" >}} di parte.

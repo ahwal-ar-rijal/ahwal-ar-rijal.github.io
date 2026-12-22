@@ -1,6 +1,11 @@
 {{ define "main" }}
 <article data-pagefind-body>
 <h1>{{ .Title }}</h1>
+{{- if .Params.indice }}
+{{- with .TableOfContents | replaceRE `</?nav[^>]*>` "" }}
+<nav class="indice" aria-label="Indice della pagina">{{ . | safeHTML }}</nav>
+{{- end }}
+{{- end }}
 {{ .Content }}
 </article>
 {{ end }}

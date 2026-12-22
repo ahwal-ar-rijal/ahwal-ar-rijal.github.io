@@ -22,7 +22,7 @@
   font-family: Amiri;
   src: url(/fonts/amiri.woff2) format("woff2");
   font-weight: 400; font-display: swap;
-  unicode-range: U+0600-06FF, U+200C-200F;
+  unicode-range: U+0600-06FF, U+200C-200F, U+FDFA;
 }
 
 :root {
