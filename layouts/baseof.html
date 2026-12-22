@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+{{ partial "head.html" . }}
+{{- block "head" . }}{{ end }}
+</head>
+<body>
+<a class="salta" href="#c">Vai al contenuto</a>
+{{ partial "header.html" . }}
+<main id="c" class="w">
+{{ block "main" . }}{{ end }}
+</main>
+{{ partial "footer.html" . }}
+</body>
+</html>

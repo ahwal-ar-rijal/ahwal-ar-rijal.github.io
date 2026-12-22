@@ -1,0 +1,23 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+{{- $titolo := cond .IsHome site.Title (printf "%s · %s" .Title site.Params.breve) }}
+{{- $desc := site.Params.description }}
+{{- with .Params.ruolo }}{{ $desc = printf "%s — %s" $.Title . }}{{ end }}
+{{- with .Description }}{{ $desc = . }}{{ end }}
+<title>{{ $titolo }}</title>
+<meta name="description" content="{{ $desc }}">
+{{- if eq .Kind "404" }}
+<meta name="robots" content="noindex">
+{{- else }}
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:type" content="{{ if eq .Section "persone" }}article{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ $titolo }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ site.Params.breve }}">
+<meta property="og:locale" content="it_IT">
+{{- end }}
+{{- with resources.Get "css/main.css" | minify | fingerprint }}
+<style>{{ .Content | safeCSS }}</style>
+{{- end }}

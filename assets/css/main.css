@@ -1,0 +1,127 @@
+/* Aḥwāl ar-riǧāl — unico foglio di stile, inserito inline (≤ 10 KB minificato). */
+
+:root {
+  --bg: #f7f6f1;
+  --ink: #1c1f1b;
+  --mut: #565d52;
+  --ln: #d6d3c6;
+  --ac: #0d4a37;
+  --qb: #e9efe9;
+  --dt: #14614a; --db: #e6f2ea; --dl: #9cc8ad;
+  --at: #1f4e79; --ab: #e6eef7; --al: #a9c3df;
+  --pt: #7a4f0f; --pb: #fbf0d9; --pl: #dcc189;
+  --serif: Georgia, "Times New Roman", serif;
+  --arab: "Geeza Pro", "Traditional Arabic", "Noto Naskh Arabic", serif;
+  --mono: ui-monospace, Consolas, "Liberation Mono", monospace;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121411;
+    --ink: #e9ece6;
+    --mut: #a9b1a4;
+    --ln: #343a30;
+    --ac: #8fd8b8;
+    --qb: #1a2620;
+    --dt: #8fd8b8; --db: #173026; --dl: #2f5c45;
+    --at: #a3c6ec; --ab: #17283a; --al: #2f4d6c;
+    --pt: #e8bd6a; --pb: #2e2614; --pl: #5c4b20;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1.0625rem/1.7 var(--serif);
+}
+.w { max-width: 66ch; margin: 0 auto; padding: 0 1.125rem; }
+
+a { color: var(--ac); text-underline-offset: .15em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid var(--ac); outline-offset: 2px; }
+
+h1, h2, h3, h4 { line-height: 1.3; margin: 2em 0 .5em; }
+h1 { font-size: clamp(1.65rem, 6vw, 2.3rem); margin-top: .8em; }
+h2 { font-size: 1.4rem; padding-bottom: .25em; border-bottom: 2px solid var(--ink); }
+h3 { font-size: 1.15rem; }
+h4 { font-size: 1rem; margin-top: 1.5em; }
+p, ul, ol, blockquote { margin: .8em 0; }
+li { margin: .35em 0; }
+
+[lang="ar"] { font-family: var(--arab); font-size: 1.15em; line-height: 1.9; }
+.h1ar { display: block; font-weight: 400; color: var(--mut); margin-top: .25em; }
+
+blockquote { padding: .5em 1em; border-inline-start: 3px solid var(--ac); background: var(--qb); }
+blockquote p { margin: .4em 0; }
+
+.mut, .meta { color: var(--mut); }
+.meta { font-size: .9rem; }
+.ruolo { font-size: 1.1rem; margin-top: 0; }
+
+/* Gradi: lettera visibile, nome per i lettori di schermo; il colore è solo un rinforzo. */
+.g {
+  display: inline-block;
+  font: 700 .75rem/1.5 var(--mono);
+  padding: 0 .4em;
+  border: 1px solid;
+  border-radius: 3px;
+  vertical-align: .15em;
+  white-space: nowrap;
+}
+.gD { color: var(--dt); background: var(--db); border-color: var(--dl); }
+.gA { color: var(--at); background: var(--ab); border-color: var(--al); }
+.gP { color: var(--pt); background: var(--pb); border-color: var(--pl); }
+
+.vh {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.salta { position: absolute; left: -999px; }
+.salta:focus { left: 1rem; top: .5rem; background: var(--bg); padding: .4em .8em; }
+
+/* Testata e piede */
+header.sito {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0 1rem; padding-top: .5rem; padding-bottom: .5rem;
+  border-bottom: 1px solid var(--ln);
+}
+.marchio { font-weight: 700; text-decoration: none; color: var(--ink); padding: .5rem 0; }
+header.sito ul { display: flex; gap: .25rem; list-style: none; margin: 0; padding: 0; }
+header.sito li { margin: 0; }
+header.sito nav a { display: inline-block; padding: .55rem .6rem; text-decoration: none; }
+header.sito nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+footer.sito { margin-top: 4rem; padding-top: 1rem; padding-bottom: 2rem; border-top: 1px solid var(--ln); color: var(--mut); font-size: .9rem; }
+
+/* Elenco con filtro per iniziale (solo ancore e :target) */
+.lettere { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; }
+.lettere li { margin: 0; }
+.lettere a {
+  display: inline-block; min-width: 2.75rem; padding: 0 .6rem;
+  line-height: 2.75rem; text-align: center; text-decoration: none;
+  border: 1px solid var(--ln); border-radius: 4px;
+}
+.gruppi:has(section:target) section:not(:target) { display: none; }
+.schede { list-style: none; padding: 0; }
+.schede li { margin: 0 0 1rem; }
+
+/* Scheda */
+.indice ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; list-style: none; padding: 0; }
+.indice li { margin: .2em 0; }
+.vs { display: grid; gap: 0 1.5rem; }
+@media (min-width: 48rem) { .vs { grid-template-columns: 1fr 1fr; } }
+.tl { list-style: none; padding: 0 0 0 1rem; border-inline-start: 2px solid var(--ln); }
+.tl li { margin: 0 0 1rem; }
+.data { display: block; font-weight: 700; color: var(--ac); font-size: .9rem; }
+.fonti { padding-left: 1.1rem; }
+.chiusa { margin-top: 3rem; font-style: italic; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

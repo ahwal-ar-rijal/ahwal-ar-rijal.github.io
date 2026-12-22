@@ -1,0 +1,25 @@
+baseURL = "https://ahwal-ar-rijal.github.io/"
+locale = "it"
+disableHugoGeneratorInject = true
+defaultContentLanguage = "it"
+title = "Aḥwāl ar-riǧāl — Le condizioni degli uomini"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  breve = "Aḥwāl ar-riǧāl"
+  description = "Schede su persone di scienza: ciò che risulta dalle fonti, con grado di attendibilità."
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.goldmark.extensions]
+  typographer = false
+
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 2
+
+[sitemap]
+  changeFreq = ""
+  priority = -1

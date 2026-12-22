@@ -1,0 +1,29 @@
+{{ define "main" }}
+<h1>{{ site.Title }}</h1>
+{{ .Content }}
+{{- $p := sort (where site.RegularPages "Section" "persone") "Params.ricerca" }}
+{{- $ini := slice }}
+{{- range $p }}{{ $ini = $ini | append (upper (substr .Params.ricerca 0 1)) }}{{ end }}
+{{- $ini = uniq $ini }}
+{{- if $p }}
+<nav aria-label="Iniziali"><ul class="lettere">
+<li><a href="#elenco">Tutte</a></li>
+{{- range $ini }}<li><a href="#lettera-{{ lower . }}">{{ . }}</a></li>{{ end }}
+</ul></nav>
+<div class="gruppi" id="elenco">
+{{- range $ini }}
+{{- $l := . }}
+<section id="lettera-{{ lower $l }}">
+<h2>{{ $l }}</h2>
+<ul class="schede">
+{{- range $p }}{{ if eq (upper (substr .Params.ricerca 0 1)) $l }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.title_ar }} <span lang="ar" dir="rtl">{{ . }}</span>{{ end }}{{ with .Params.ruolo }}<br><span class="mut">{{ . }}</span>{{ end }}</li>
+{{- end }}{{ end }}
+</ul>
+</section>
+{{- end }}
+</div>
+{{- else }}
+<p>Nessuna scheda pubblicata.</p>
+{{- end }}
+{{ end }}

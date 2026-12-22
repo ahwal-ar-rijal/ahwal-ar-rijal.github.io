@@ -1,0 +1,9 @@
+<header class="sito w">
+<a class="marchio" href="/">{{ site.Params.breve }}</a>
+<nav aria-label="Principale"><ul>
+{{- $qui := .RelPermalink }}
+{{- range slice (dict "t" "Schede" "u" "/") (dict "t" "Metodo" "u" "/metodo/") (dict "t" "Cerca" "u" "/cerca/") }}
+<li><a href="{{ .u }}"{{ if eq $qui .u }} aria-current="page"{{ end }}>{{ .t }}</a></li>
+{{- end }}
+</ul></nav>
+</header>
