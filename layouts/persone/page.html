@@ -1,0 +1,34 @@
+{{ define "main" }}
+<article data-pagefind-body>
+<header>
+<h1>{{ .Title }}{{ with .Params.title_ar }}<span class="h1ar" lang="ar" dir="rtl">{{ . }}</span>{{ end }}</h1>
+{{- with .Params.ruolo }}
+<p class="ruolo">{{ . }}</p>
+{{- end }}
+<p class="meta">{{ with .Params.aggiornata }}Aggiornata il <time datetime="{{ time.Format "2006-01-02" . }}">{{ time.Format ":date_long" . }}</time> · {{ end }}Trascrizione DIN 31635</p>
+{{- with .Params.alias }}
+<p class="meta">Altre grafie: {{ delimit . " · " }}{{ with $.Params.ricerca }} · {{ . }}{{ end }}</p>
+{{- end }}
+</header>
+{{- $toc := .TableOfContents | replaceRE `</?nav[^>]*>` "" }}
+{{- if or $toc .Params.fonti }}
+<nav class="indice" aria-label="Indice della scheda">
+{{- if $toc }}{{ replace $toc "</ul>" `<li><a href="#fonti">Fonti</a></li></ul>` | safeHTML }}{{ else }}<ul><li><a href="#fonti">Fonti</a></li></ul>{{ end -}}
+</nav>
+{{- end }}
+{{ .Content }}
+{{- with .Params.fonti }}
+<h2 id="fonti">Fonti</h2>
+<ul class="fonti">
+{{- range . }}
+<li>{{ $t := .testo | $.Page.RenderString }}{{ with .url }}<a href="{{ . }}">{{ $t }}</a>{{ else }}{{ $t }}{{ end }}</li>
+{{- end }}
+</ul>
+{{- else }}
+{{- errorf "scheda senza fonti: %s" .File.Path }}
+{{- end }}
+{{- with .Params.chiusa }}
+<p class="chiusa">{{ . }}</p>
+{{- end }}
+</article>
+{{ end }}

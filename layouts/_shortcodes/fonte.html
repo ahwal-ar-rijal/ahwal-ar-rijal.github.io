@@ -1,0 +1,3 @@
+{{- $u := .Get "url" -}}
+{{- if not $u }}{{ errorf "fonte senza url in %s" .Page.File.Path }}{{ end -}}
+<a href="{{ $u }}">{{ with .Inner }}{{ . | strings.TrimSpace | $.Page.RenderString }}{{ else }}Fonte{{ end }}</a>
